@@ -1,0 +1,179 @@
+/* General Reset and Styling */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: linear-gradient(to right, #f7f9fc, #e3f2fd);
+  color: #333;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  color: #6a5acd;
+  font-weight: 600;
+}
+
+/* Form Styling */
+.form-container {
+  background-color: rgba(255, 255, 255, 0.85);
+  padding: 2rem;
+  border-radius: 20px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+  max-width: 600px;
+  width: 100%;
+  backdrop-filter: blur(12px);
+}
+
+label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+  color: #333;
+}
+
+input, select {
+  width: 100%;
+  padding: 0.75rem;
+  margin-bottom: 1.25rem;
+  border: none;
+  border-radius: 15px;
+  background: #eef2ff;
+  box-shadow: inset 2px 2px 5px #cbd5e1, inset -2px -2px 5px #ffffff;
+  transition: all 0.3s ease;
+}
+
+input:focus, select:focus {
+  outline: none;
+  background: #e0e7ff;
+  box-shadow: inset 2px 2px 5px #b0bec5, inset -2px -2px 5px #ffffff;
+}
+
+.gender-group legend {
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+}
+
+.gender-group label {
+  display: inline-flex;
+  align-items: center;
+  margin-right: 1.5rem;
+  font-weight: normal;
+  gap: 0.25rem;
+}
+
+.gender-group input[type="radio"] {
+  accent-color: #6a5acd;
+  transform: scale(1.2);
+}
+
+.inline-inputs {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.inline-inputs > div {
+  flex: 1;
+  min-width: 140px;
+}
+
+.submit-btn {
+  background: #f0f4ff;
+  color: #333;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 15px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 3px 3px 10px #cbd5e1, -3px -3px 10px #ffffff;
+  transition: all 0.3s ease;
+}
+
+.submit-btn:hover {
+  background: #dce4ff;
+  box-shadow: inset 2px 2px 5px #b0bec5, inset -2px -2px 5px #ffffff;
+}
+
+/* Recommendation Page */
+.container {
+  max-width: 800px;
+  margin: auto;
+  background: #ffffff;
+  padding: 2rem;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(6px);
+}
+
+.recommendation-content {
+  margin-top: 1.5rem;
+  background: #f0f8ff;
+  padding: 1.5rem;
+  border-radius: 10px;
+  white-space: pre-wrap;
+}
+
+.back-link {
+  display: inline-block;
+  margin-top: 1.5rem;
+  color: #1976d2;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+  
+}
+
+/* Background images for specific pages */
+body.index-page {
+  background: url('/static/images/back.png') no-repeat center center fixed;
+  background-size: cover;
+}
+
+body.recommendation-page {
+  background: url('/static/images/recom.png') no-repeat center center fixed;
+  background-size: cover;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .form-container, .container {
+    padding: 1.5rem;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  .inline-inputs {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 480px) {
+  .form-container, .container {
+    padding: 1rem;
+  }
+
+  h1 {
+    font-size: 1.25rem;
+  }
+
+  input, select, .submit-btn {
+    font-size: 0.9rem;
+  }
+}
